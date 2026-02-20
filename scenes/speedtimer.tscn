@@ -1,0 +1,27 @@
+[gd_scene format=3 uid="uid://duxxxab6f2wxh"]
+
+[ext_resource type="Script" uid="uid://dt8fiiauc1vrj" path="res://scripts/speedtimer.gd" id="1_6pf8p"]
+[ext_resource type="FontFile" uid="uid://d0p5vll3ribkj" path="res://assets/fonts/PixelOperator8-Bold.ttf" id="2_px5vj"]
+
+[sub_resource type="GDScript" id="GDScript_hfadf"]
+
+[node name="CanvasLayer" type="CanvasLayer" unique_id=859062246]
+script = ExtResource("1_6pf8p")
+
+[node name="Label" type="Label" parent="." unique_id=1318952236]
+unique_name_in_owner = true
+anchors_preset = 1
+anchor_left = 1.0
+anchor_right = 1.0
+offset_left = -298.0
+offset_bottom = 70.0
+grow_horizontal = 0
+size_flags_horizontal = 8
+size_flags_vertical = 0
+theme_override_colors/font_color = Color(0, 0, 0, 1)
+theme_override_fonts/font = ExtResource("2_px5vj")
+theme_override_font_sizes/font_size = 32
+text = "0.00"
+horizontal_alignment = 2
+vertical_alignment = 1
+script = SubResource("GDScript_hfadf")

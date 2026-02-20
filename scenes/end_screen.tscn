@@ -1,0 +1,176 @@
+[gd_scene format=3 uid="uid://c14sxhr0osiyq"]
+
+[ext_resource type="Texture2D" uid="uid://bhe1bqv6k0na8" path="res://assets/sprites/endscreen.png" id="1_kq7ac"]
+[ext_resource type="FontFile" uid="uid://d0p5vll3ribkj" path="res://assets/fonts/PixelOperator8-Bold.ttf" id="2_6e1uj"]
+[ext_resource type="Script" uid="uid://cly8rh2d0wrx" path="res://scripts/endscreen.gd" id="2_jc7ji"]
+[ext_resource type="Script" uid="uid://cksx7vlj8d3cg" path="res://scripts/final_time.gd" id="4_87vmq"]
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_6e1uj"]
+texture = ExtResource("1_kq7ac")
+modulate_color = Color(0.49485445, 0.4948545, 0.49485445, 1)
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_jc7ji"]
+bg_color = Color(1, 1, 1, 1)
+corner_radius_top_left = 16
+corner_radius_top_right = 16
+corner_radius_bottom_right = 16
+corner_radius_bottom_left = 16
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_87vmq"]
+bg_color = Color(0.34509805, 0.34509805, 0.34509805, 1)
+corner_radius_top_left = 16
+corner_radius_top_right = 16
+corner_radius_bottom_right = 16
+corner_radius_bottom_left = 16
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_g44xs"]
+bg_color = Color(0.30200383, 0.30200386, 0.30200377, 1)
+corner_radius_top_left = 16
+corner_radius_top_right = 16
+corner_radius_bottom_right = 16
+corner_radius_bottom_left = 16
+
+[node name="Control" type="Control" unique_id=1887894842]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="Panel" type="Panel" parent="." unique_id=173542728]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = -165.33337
+offset_top = -93.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_styles/panel = SubResource("StyleBoxTexture_6e1uj")
+script = ExtResource("2_jc7ji")
+
+[node name="Label" type="Label" parent="Panel" unique_id=432690483]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -268.3333
+offset_top = -258.5
+offset_right = 409.6667
+offset_bottom = -155.5
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_colors/font_color = Color(1, 1, 1, 1)
+theme_override_colors/font_shadow_color = Color(0, 0, 0, 1)
+theme_override_constants/shadow_offset_x = 6
+theme_override_constants/shadow_offset_y = 6
+theme_override_fonts/font = ExtResource("2_6e1uj")
+theme_override_font_sizes/font_size = 48
+text = "Collect O' Speed"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="Label2" type="Label" parent="Panel" unique_id=1095513622]
+unique_name_in_owner = true
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -270.3333
+offset_top = -185.5
+offset_right = 407.6667
+offset_bottom = -82.5
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_colors/font_color = Color(1, 1, 1, 1)
+theme_override_colors/font_shadow_color = Color(0, 0, 0, 1)
+theme_override_constants/shadow_offset_x = 6
+theme_override_constants/shadow_offset_y = 6
+theme_override_fonts/font = ExtResource("2_6e1uj")
+theme_override_font_sizes/font_size = 48
+text = "Time: 0.00s"
+horizontal_alignment = 1
+vertical_alignment = 1
+script = ExtResource("4_87vmq")
+
+[node name="Label3" type="Label" parent="Panel" unique_id=1877573504]
+unique_name_in_owner = true
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -268.3333
+offset_top = -103.5
+offset_right = 409.6667
+offset_bottom = -0.5
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_colors/font_color = Color(1, 1, 1, 1)
+theme_override_colors/font_shadow_color = Color(0, 0, 0, 1)
+theme_override_constants/shadow_offset_x = 6
+theme_override_constants/shadow_offset_y = 6
+theme_override_fonts/font = ExtResource("2_6e1uj")
+theme_override_font_sizes/font_size = 48
+text = "Deaths: 0"
+horizontal_alignment = 1
+vertical_alignment = 1
+script = ExtResource("4_87vmq")
+
+[node name="VBoxContainer2" type="VBoxContainer" parent="." unique_id=479963880]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -409.0
+offset_top = -13.0
+offset_right = 409.0
+offset_bottom = 289.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_constants/separation = 16
+
+[node name="Button" type="Button" parent="VBoxContainer2" unique_id=2090503186]
+layout_mode = 2
+size_flags_vertical = 3
+theme_override_colors/font_color = Color(0, 0, 0, 1)
+theme_override_fonts/font = ExtResource("2_6e1uj")
+theme_override_font_sizes/font_size = 32
+theme_override_styles/normal = SubResource("StyleBoxFlat_jc7ji")
+theme_override_styles/pressed = SubResource("StyleBoxFlat_87vmq")
+theme_override_styles/hover = SubResource("StyleBoxFlat_g44xs")
+text = "Play Again"
+
+[node name="Button2" type="Button" parent="VBoxContainer2" unique_id=1151084246]
+layout_mode = 2
+size_flags_vertical = 3
+theme_override_colors/font_color = Color(0, 0, 0, 1)
+theme_override_fonts/font = ExtResource("2_6e1uj")
+theme_override_font_sizes/font_size = 32
+theme_override_styles/normal = SubResource("StyleBoxFlat_jc7ji")
+theme_override_styles/pressed = SubResource("StyleBoxFlat_87vmq")
+theme_override_styles/hover = SubResource("StyleBoxFlat_g44xs")
+text = "Main Menu"
+
+[node name="Button3" type="Button" parent="VBoxContainer2" unique_id=621475490]
+layout_mode = 2
+size_flags_vertical = 3
+theme_override_colors/font_color = Color(0, 0, 0, 1)
+theme_override_fonts/font = ExtResource("2_6e1uj")
+theme_override_font_sizes/font_size = 32
+theme_override_styles/normal = SubResource("StyleBoxFlat_jc7ji")
+theme_override_styles/pressed = SubResource("StyleBoxFlat_87vmq")
+theme_override_styles/hover = SubResource("StyleBoxFlat_g44xs")
+text = "Exit"
+
+[connection signal="pressed" from="VBoxContainer2/Button" to="Panel" method="_on_play_pressed"]
+[connection signal="pressed" from="VBoxContainer2/Button2" to="Panel" method="_on_menu_pressed"]
+[connection signal="pressed" from="VBoxContainer2/Button3" to="Panel" method="_on_exit_pressed"]
